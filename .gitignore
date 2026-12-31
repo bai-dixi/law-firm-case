@@ -1,0 +1,16 @@
+# build output
+backend/target/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# runtime uploads
+backend/upload/
+upload/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+*.log
